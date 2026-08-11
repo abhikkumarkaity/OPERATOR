@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SCHEMATIC MARKET LOGGER // NETWORK 001</title>
+  <link rel="stylesheet" href="css/logger.css?v=3" />
+</head>
+<body>
+  <!-- ============ BOOT / NETWORK INITIALIZATION ============ -->
+  <div id="boot" class="boot">
+    <div class="boot-inner">
+      <div class="boot-corner tl"></div><div class="boot-corner tr"></div>
+      <div class="boot-corner bl"></div><div class="boot-corner br"></div>
+      <div class="boot-line">SECURE OBSERVATION CHANNEL</div>
+      <div class="boot-title">SCHEMATIC MARKET LOGGER</div>
+      <div class="boot-sub">INITIALIZING</div>
+      <div class="boot-bar"><span id="bootFill" class="boot-fill"></span></div>
+      <div class="boot-meta">
+        <span>CHANNEL: MARKET LOGGER</span>
+        <span id="bootStatus">STATUS: LINKING…</span>
+      </div>
+      <button id="enterBtn" class="enter-btn" disabled>[ ENTER ]</button>
+    </div>
+  </div>
+
+  <!-- ============ MAIN DASHBOARD ============ -->
+  <main id="app" class="app hidden">
+    <header class="topbar">
+      <div class="brand-wrap">
+        <span class="brand-mark">▚</span>
+        <div class="brand">SCHEMATIC MARKET LOGGER</div>
+      </div>
+      <div class="top-right">
+        <span class="rec-dot" id="recDot"></span>
+        <span id="topStatus" class="top-status">STANDBY</span>
+      </div>
+    </header>
+
+    <section class="grid">
+      <!-- LEFT: BLOG -->
+      <aside class="panel blog">
+        <div class="panel-head"><span>BLOG</span></div>
+        <div id="blogList" class="blog-list">
+          <div class="empty">NO REPORTS</div>
+        </div>
+      </aside>
+
+      <!-- RIGHT TOP: MARKET OBSERVATION (live feed) -->
+      <section class="panel observation">
+        <div class="panel-head">
+          <span>MARKET OBSERVATION</span>
+          <span id="obsStatus" class="status-pill offline">● OFFLINE</span>
+        </div>
+        <div class="obs-meta">
+          <span id="obsDate">—</span>
+          <span id="obsCount">0 OBSERVATIONS</span>
+        </div>
+        <div id="obsFeed" class="obs-feed">
+          <div class="empty">NO ANALYSIS AVAILABLE</div>
+        </div>
+        <div class="obs-foot">
+          <button id="downloadTxt" class="ghost-btn">[ DOWNLOAD PDF ]</button>
+          <button id="archiveBtn" class="ghost-btn">[ ARCHIVE ]</button>
+        </div>
+      </section>
+
+      <!-- RIGHT BOTTOM: NEWS -->
+      <section class="panel news">
+        <div class="panel-head"><span>NEWS</span></div>
+        <div id="newsList" class="news-list">
+          <div class="empty">NO ENTRIES</div>
+        </div>
+      </section>
+    </section>
+
+    <footer class="statusbar" id="statusbar">
+      <span id="sbOperator">OPERATOR: —</span>
+      <span id="sbChannel">CHANNEL: LIVE ANALYSIS</span>
+      <span id="sbRecording">RECORDING: —</span>
+      <span id="sbClock">--:--:--</span>
+    </footer>
+  </main>
+
+  <!-- ============ ARCHIVE OVERLAY ============ -->
+  <div id="archive" class="overlay hidden">
+    <div class="overlay-box">
+      <div class="overlay-head">
+        <span>HISTORICAL RECORD</span>
+        <button id="archiveClose" class="ghost-btn">[ CLOSE ]</button>
+      </div>
+      <div id="archiveList" class="archive-list"></div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="js/logger.js?v=4"></script>
+</body>
+</html>

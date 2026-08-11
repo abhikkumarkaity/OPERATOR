@@ -1,0 +1,127 @@
+{
+  "date": "2026-08-11",
+  "status": "ARCHIVED",
+  "opened_at": "2026-08-11T23:46:03",
+  "observations": [
+    {
+      "id": 1786472226222,
+      "ts": "2026-08-11T23:47:06",
+      "time": "23:47",
+      "body": "HI"
+    }
+  ],
+  "news": [
+    {
+      "time": "23:47",
+      "body": "MARKET NEWS",
+      "source": "OPERATOR",
+      "auto": false
+    },
+    {
+      "source": "ET Markets",
+      "body": "Shiprocket draws Goldman Sachs, HDFC MF, SBI MF and others to Rs 727 crore anchor round ahead of IPO",
+      "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/shiprocket-draws-goldman-sachs-hdfc-mf-sbi-mf-and-others-to-727-crore-anchor-round-ahead-of-ipo/articleshow/133160685.cms",
+      "time": "22:23",
+      "auto": true
+    },
+    {
+      "source": "Business Standard",
+      "body": "CAS may cause near-term drag in index-options trading: Bernstein",
+      "link": "https://www.business-standard.com/markets/news/cas-may-cause-near-term-drag-in-index-options-trading-bernstein-126081101048_1.html",
+      "time": "22:27",
+      "auto": true
+    },
+    {
+      "source": "Moneycontrol",
+      "body": "Taking Stock: Market fails to hold on to day#39;s gains, ends marginally higher",
+      "link": "https://www.moneycontrol.com/news/local-markets/taking-stock-market-fails-to-holdto-day39s-gains-ends-marginally-higher_17531871.html",
+      "time": "15:46",
+      "auto": true
+    },
+    {
+      "source": "Livemint",
+      "body": "Shiprocket raises  ₹727 crore from anchor investors ahead of IPO launch on Wednesday",
+      "link": "https://www.livemint.com/market/stock-market-news/shiprocket-raises-rs-727-crore-from-anchor-investors-ahead-of-ipo-launch-on-wednesday-11786465617676.html",
+      "time": "22:28",
+      "auto": true
+    },
+    {
+      "source": "Investing.com",
+      "body": "Rocket Lab earnings analysis: questions answered and next catalysts",
+      "link": "https://www.investing.com/news/stock-market-news/rocket-lab-earnings-analysis-questions-answered-and-next-catalysts-93CH-4852393",
+      "time": "23:55",
+      "auto": true
+    },
+    {
+      "source": "CNBC Markets",
+      "body": "U.S. economy unexpectedly lost 23,000 jobs in July",
+      "link": "https://www.cnbc.com/2026/08/07/jobs-report-july-2026.html",
+      "time": "00:44",
+      "auto": true
+    },
+    {
+      "source": "Yahoo Finance",
+      "body": "Gold prices today, Tuesday, August 11, 2026: Gold remains over $4,400 as Iran situation worsens",
+      "link": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-tuesday-august-11-2026-gold-remains-over-4400-as-iran-situation-worsens-115212228.html",
+      "time": "23:55",
+      "auto": true
+    },
+    {
+      "source": "ET Markets",
+      "body": "Gold edges higher near two-month peak ahead of US inflation data",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/gold-edges-higher-near-two-month-peak-ahead-of-us-inflation-data/articleshow/133159810.cms",
+      "time": "21:34",
+      "auto": true
+    },
+    {
+      "source": "Business Standard",
+      "body": "State Bank of India set to raise funds through 5-year dollar bond",
+      "link": "https://www.business-standard.com/markets/news/state-bank-of-india-set-to-raise-funds-through-5-year-dollar-bond-126081101993_1.html",
+      "time": "21:55",
+      "auto": true
+    },
+    {
+      "source": "Moneycontrol",
+      "body": "Sensex, Nifty gain for third day in a row; easing volatility to support bull trend",
+      "link": "https://www.moneycontrol.com/news/local-markets/sensex-nifty-gain-for-third-daya-row-easing-volatility-to-support-bull-trend_17531821.html",
+      "time": "14:51",
+      "auto": true
+    },
+    {
+      "source": "Livemint",
+      "body": "Landmark Cars net profit nearly doubles to  ₹14.5 crore in Q1; revenue rises 22%",
+      "link": "https://www.livemint.com/market/stock-market-news/landmark-cars-net-profit-nearly-doubles-to-rs-14-5-crore-in-q1-revenue-rises-22-11786461913873.html",
+      "time": "21:04",
+      "auto": true
+    },
+    {
+      "source": "Investing.com",
+      "body": "For McDonald’s and rivals, cheap deals no longer do the trick",
+      "link": "https://www.investing.com/news/stock-market-news/for-mcdonalds-and-rivals-cheap-deals-no-longer-do-the-trick-4851190",
+      "time": "23:55",
+      "auto": true
+    },
+    {
+      "source": "CNBC Markets",
+      "body": "Here are three key takeaways from the disappointing July jobs report",
+      "link": "https://www.cnbc.com/2026/08/07/here-are-three-key-takeaways-from-the-disappointing-july-jobs-report.html",
+      "time": "23:39",
+      "auto": true
+    },
+    {
+      "source": "Yahoo Finance",
+      "body": "Iran demands, Berkshire Hathaway results and U.S. inflation shape market sentiment: Dow Jones, S&P, Nasdaq, Wall Street Futures",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/iran-demands-berkshire-hathaway-results-090605979.html",
+      "time": "23:55",
+      "auto": true
+    }
+  ],
+  "news_manual": [
+    {
+      "time": "23:47",
+      "body": "MARKET NEWS",
+      "source": "OPERATOR",
+      "auto": false
+    }
+  ]
+}

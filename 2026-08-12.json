@@ -1,0 +1,175 @@
+{
+  "date": "2026-08-12",
+  "status": "LIVE",
+  "opened_at": "2026-08-12T00:20:54",
+  "observations": [
+    {
+      "id": 1786474298041,
+      "ts": "2026-08-12T00:21:38",
+      "time": "00:21",
+      "body": "hi"
+    },
+    {
+      "id": 1786475250832,
+      "ts": "2026-08-12T00:37:30",
+      "time": "00:37",
+      "body": "hi"
+    },
+    {
+      "id": 1786475252429,
+      "ts": "2026-08-12T00:37:32",
+      "time": "00:37",
+      "body": "hi"
+    },
+    {
+      "id": 1786475253867,
+      "ts": "2026-08-12T00:37:33",
+      "time": "00:37",
+      "body": "hi"
+    },
+    {
+      "id": 1786475255321,
+      "ts": "2026-08-12T00:37:35",
+      "time": "00:37",
+      "body": "hi"
+    },
+    {
+      "id": 1786475256808,
+      "ts": "2026-08-12T00:37:36",
+      "time": "00:37",
+      "body": "hi"
+    },
+    {
+      "id": 1786475258049,
+      "ts": "2026-08-12T00:37:38",
+      "time": "00:37",
+      "body": "hi"
+    },
+    {
+      "id": 1786475259339,
+      "ts": "2026-08-12T00:37:39",
+      "time": "00:37",
+      "body": "hi"
+    },
+    {
+      "id": 1786475261377,
+      "ts": "2026-08-12T00:37:41",
+      "time": "00:37",
+      "body": "hi"
+    }
+  ],
+  "news": [
+    {
+      "time": "00:22",
+      "body": "hi test blog",
+      "source": "OPERATOR",
+      "auto": false
+    },
+    {
+      "source": "ET Markets",
+      "body": "US stocks: US market ends down as Iran peace deal optimism fades",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-us-market-ends-down-as-iran-peace-deal-optimism-fades/articleshow/133165118.cms",
+      "time": "01:38",
+      "auto": true
+    },
+    {
+      "source": "Business Standard",
+      "body": "CAS may cause near-term drag in index-options trading: Bernstein",
+      "link": "https://www.business-standard.com/markets/news/cas-may-cause-near-term-drag-in-index-options-trading-bernstein-126081101048_1.html",
+      "time": "22:27",
+      "auto": true
+    },
+    {
+      "source": "Livemint",
+      "body": "Chicago grains weaken in positioning ahead of USDA report",
+      "link": "https://www.livemint.com/market/chicago-grains-weaken-in-positioning-ahead-of-usda-report-11786474783700.html",
+      "time": "00:29",
+      "auto": true
+    },
+    {
+      "source": "Investing.com",
+      "body": "Super Micro forecasts upbeat annual revenue",
+      "link": "https://www.investing.com/news/stock-market-news/super-micro-forecasts-upbeat-annual-revenue-4852587",
+      "time": "02:15",
+      "auto": true
+    },
+    {
+      "source": "CNBC Markets",
+      "body": "An inflation report Wednesday should be a big deal for the Fed. Here's what to expect",
+      "link": "https://www.cnbc.com/2026/08/11/an-inflation-report-wednesday-should-be-a-big-deal-for-the-fed-heres-what-to-expect.html",
+      "time": "00:04",
+      "auto": true
+    },
+    {
+      "source": "Yahoo Finance",
+      "body": "Gold prices today, Tuesday, August 11, 2026: Gold remains over $4,400 as Iran situation worsens",
+      "link": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-tuesday-august-11-2026-gold-remains-over-4400-as-iran-situation-worsens-115212228.html",
+      "time": "02:15",
+      "auto": true
+    },
+    {
+      "source": "ET Markets",
+      "body": "Fed’s Austan Goolsbee says inflation is the biggest problem on Fed rate signal",
+      "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/feds-austan-goolsbee-says-inflation-is-the-biggest-problem-on-fed-rate-signal/articleshow/133164860.cms",
+      "time": "01:15",
+      "auto": true
+    },
+    {
+      "source": "Business Standard",
+      "body": "State Bank of India set to raise funds through 5-year dollar bond",
+      "link": "https://www.business-standard.com/markets/news/state-bank-of-india-set-to-raise-funds-through-5-year-dollar-bond-126081101993_1.html",
+      "time": "21:55",
+      "auto": true
+    },
+    {
+      "source": "Livemint",
+      "body": "Colombia Coffee Exports Largely Halted After Deadly Earthquake",
+      "link": "https://www.livemint.com/market/colombia-coffee-exports-largely-halted-after-deadly-earthquake-11786474721326.html",
+      "time": "00:28",
+      "auto": true
+    },
+    {
+      "source": "Investing.com",
+      "body": "Oracle, Quantinuum partner to bring quantum computing to cloud",
+      "link": "https://www.investing.com/news/stock-market-news/oracle-quantinuum-partner-to-bring-quantum-computing-to-cloud-4852588",
+      "time": "02:15",
+      "auto": true
+    },
+    {
+      "source": "CNBC Markets",
+      "body": "U.S. economy unexpectedly lost 23,000 jobs in July",
+      "link": "https://www.cnbc.com/2026/08/07/jobs-report-july-2026.html",
+      "time": "00:44",
+      "auto": true
+    },
+    {
+      "source": "Yahoo Finance",
+      "body": "Hedge Funds Made Their Rarest Bitcoin Bet in Years, But 2 Charts Say Wait",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/hedge-funds-made-rarest-bitcoin-120000987.html",
+      "time": "02:15",
+      "auto": true
+    },
+    {
+      "source": "ET Markets",
+      "body": "Why the US-Iran war continues to disrupt oil markets",
+      "link": "https://economictimes.indiatimes.com/markets/commodities/news/why-the-us-iran-war-continues-to-disrupt-oil-markets/articleshow/133163454.cms",
+      "time": "00:02",
+      "auto": true
+    },
+    {
+      "source": "Business Standard",
+      "body": "Calcutta Stock Exchange has not submitted formal revival plan to Sebi: Govt",
+      "link": "https://www.business-standard.com/markets/news/calcutta-stock-exchange-has-not-submitted-formal-revival-plan-to-sebi-govt-126081101826_1.html",
+      "time": "20:09",
+      "auto": true
+    }
+  ],
+  "news_manual": [
+    {
+      "time": "00:22",
+      "body": "hi test blog",
+      "source": "OPERATOR",
+      "auto": false
+    }
+  ]
+}
